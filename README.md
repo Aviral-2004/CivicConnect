@@ -359,18 +359,6 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
-
-This project is part of a capstone project for academic purposes.
-
----
-
-## 👥 Team
-
-**Group 51** - Capstone Project
-
----
-
 ## 🙏 Acknowledgments
 
 - Next.js team for the amazing framework
@@ -378,14 +366,6 @@ This project is part of a capstone project for academic purposes.
 - Prisma for the excellent ORM
 - OpenStreetMap & Leaflet for mapping capabilities
 - All contributors and testers
-
----
-
-## 📞 Support
-
-For issues and questions:
-- Create an issue in the repository
-- Contact the development team
 
 ---
 
