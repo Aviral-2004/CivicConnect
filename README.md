@@ -18,7 +18,6 @@ CivicConnect is a modern civic engagement platform that enables citizens to repo
 - [Usage](#-usage)
 - [API Routes](#-api-routes)
 - [Contributing](#-contributing)
-- [License](#-license)
 
 ---
 
